@@ -7,10 +7,10 @@ public class Student {
     private int id;
     private int age;
     private int phone;
-    private int studentnumber;
+    private int no;
 
 
-    Student() {
+    public Student() {
     }
 
     public String getName() {
@@ -53,12 +53,12 @@ public class Student {
         this.phone = phone;
     }
 
-    public int getStudentnumber() {
-        return studentnumber;
+    public int getNo() {
+        return no;
     }
 
-    public void setStudentnumber(int studentnumber) {
-        this.studentnumber = studentnumber;
+    public void setNo(int no) {
+        this.no = no;
     }
 
     public static void book() {
